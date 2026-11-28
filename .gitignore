@@ -163,3 +163,10 @@ next-env.d.ts
 /edit_v3/remotion/assets/
 /edit_v3/remotion/vendor/
 /edit_v3/remotion/.hyperframes/
+/xmas/assets/
+/xmas/work/*.wav
+/xmas/work/*.mp4
+/xmas/out/
+/xmas/comp/assets/
+/xmas/comp/vendor/
+/xmas/comp/.hyperframes/
