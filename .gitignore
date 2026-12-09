@@ -170,3 +170,10 @@ next-env.d.ts
 /xmas/comp/assets/
 /xmas/comp/vendor/
 /xmas/comp/.hyperframes/
+agencyvo/broll/
+agencyvo/comp/assets/
+agencyvo/comp/.hyperframes/
+agencyvo/comp/vendor/
+agencyvo/work/*.wav
+agencyvo/work/*.mp4
+agencyvo/out/

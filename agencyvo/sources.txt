@@ -1,0 +1,4 @@
+Voice: AI voice, Kokoro-82M "am_michael" (via hyperframes tts model files), script supplied by the client.
+B-roll: Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree), ids 2738 44864 1436 1442 4919 22752 30005 34015 48394 22987 241 39787
+  from https://assets.mixkit.co/videos/ID/ID-1080.mp4 (or -720).
+Music: edit/assets/music.mp3 (Mixkit Stock Music Free License), ducked under the voice. SFX: synthetic, edit/assets/sfx.
