@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>VoxFlow Chalkboard Ad</title>
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Nunito"; font-weight: 700; src: url("vendor/nunito-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Nunito"; font-weight: 800; src: url("vendor/nunito-latin-800-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Nunito"; font-weight: 900; src: url("vendor/nunito-latin-900-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Caveat"; font-weight: 700; src: url("vendor/caveat-latin-700-normal.woff2") format("woff2"); }
+      body { margin: 0; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #2C5442; }
+      #cam { position: absolute; inset: 0; transform-origin: 50% 50%; }
+      .plate { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+      #art { position: absolute; inset: 0; -webkit-mask-image: url("assets/grain.png"); mask-image: url("assets/grain.png"); -webkit-mask-size: 1080px 1920px; mask-size: 1080px 1920px; }
+      #wipe { position: absolute; inset: 0; visibility: hidden; }
+      #wipe img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #eraser { position: absolute; left: 0; top: 0; width: 210px; height: 84px; visibility: hidden; filter: drop-shadow(0 14px 18px rgba(0,0,0,.45)); }
+      #eraser .felt { position: absolute; left: 0; right: 0; bottom: 0; height: 26px; background: #CFC9BC; border-radius: 0 0 10px 10px; }
+      #eraser .wood { position: absolute; left: 0; right: 0; top: 0; height: 62px; background: linear-gradient(180deg, #A9773F, #7B5128); border-radius: 12px 12px 4px 4px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="59.17">
+      <div id="cam">
+        <img class="plate" src="assets/board.jpg" alt="" />
+        <svg id="art" viewBox="0 0 1080 1920" width="1080" height="1920">
+          <defs>
+
+          </defs>
+          <g opacity="0.93">
+            <g id="s0">
+            <clipPath id="c2"><rect id="c2r" x="269.9" y="299.2" width="0" height="192.0"/></clipPath><text x="540" y="440" font-family="Nunito" font-weight="800" font-size="128" fill="#F5D35A" text-anchor="middle" clip-path="url(#c2)">$500K+</text>
+            <clipPath id="c4"><rect id="c4r" x="101.7" y="461.8" width="0" height="93.0"/></clipPath><text x="540" y="530" font-family="Nunito" font-weight="800" font-size="62" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c4)">home service companies</text>
+            <path id="p5" d="M149.25 697.9 L230 626.5 L310.75 697.9" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p6" d="M177.3 674.1 L282.7 674.1 M192.6 660.5 L267.4 660.5 M207.9 646.9 L252.1 646.9" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p7" d="M166.25 694.5 V779.5 H293.75 V694.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p8" d="M216.4 779.5 V737.0 H243.6 V779.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p9" d="M182.85 711.5 H205.75 Q208.75 711.5 208.75 714.5 V734.0 Q208.75 737.0 205.75 737.0 H182.85 Q179.85 737.0 179.85 734.0 V714.5 Q179.85 711.5 182.85 711.5 Z M254.25 711.5 H277.15 Q280.15 711.5 280.15 714.5 V734.0 Q280.15 737.0 277.15 737.0 H254.25 Q251.25 737.0 251.25 734.0 V714.5 Q251.25 711.5 254.25 711.5 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c11"><rect id="c11r" x="123.5" y="811.6" width="0" height="66.0"/></clipPath><text x="230" y="860" font-family="Nunito" font-weight="800" font-size="44" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c11)">Roofers</text>
+            <path id="p12" d="M486.0 783.0 L567.0 702.0 L577.8 712.8 L496.8 793.8 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p13" d="M545.4 660.6 L608.4 723.6 L622.8 709.2 L599.4 685.8 Q594.0 651.6 559.8 646.2 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c15"><rect id="c15r" x="392.6" y="811.6" width="0" height="66.0"/></clipPath><text x="540" y="860" font-family="Nunito" font-weight="800" font-size="44" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c15)">Remodelers</text>
+            <path id="p16" d="M781.5 704.5 H918.5 Q926.5 704.5 926.5 712.5 V781.5 Q926.5 789.5 918.5 789.5 H781.5 Q773.5 789.5 773.5 781.5 V712.5 Q773.5 704.5 781.5 704.5 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p17" d="M816.0 704.5 V677.3 H884.0 V704.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p18" d="M773.5 735.1 H926.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p19" d="M841.1 726.6 H858.9 Q861.9 726.6 861.9 729.6 V740.6 Q861.9 743.6 858.9 743.6 H841.1 Q838.1 743.6 838.1 740.6 V729.6 Q838.1 726.6 841.1 726.6 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c21"><rect id="c21r" x="661.7" y="811.6" width="0" height="66.0"/></clipPath><text x="850" y="860" font-family="Nunito" font-weight="800" font-size="44" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c21)">Home services</text>
+            <path id="p22" d="M270 406 C270 289.6 810 289.6 810 400 C810 510.4 243.0 501.2 297.0 390" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p23" d="M177.96 963.5 H202.04000000000002 Q216.04000000000002 963.5 216.04000000000002 977.5 V1042.5 Q216.04000000000002 1056.5 202.04000000000002 1056.5 H177.96 Q163.96 1056.5 163.96 1042.5 V977.5 Q163.96 963.5 177.96 963.5 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p24" d="M181.32 972.8 H198.68" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p25" d="M185.66 1045.96 A4.34 4.34 0 1 0 194.34 1045.96 A4.34 4.34 0 1 0 185.66 1045.96" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c27"><rect id="c27r" x="284.6" y="968.6" width="0" height="81.0"/></clipPath><text x="290" y="1028" font-family="Nunito" font-weight="800" font-size="54" fill="#F3F1E7" text-anchor="start" clip-path="url(#c27)">Dead-end leads</text>
+            <path id="p28" d="M124 944 L256 1076" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p29" d="M256 944 L124 1076" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c31"><rect id="c31r" x="128.4" y="1115.0" width="0" height="165.0"/></clipPath><text x="190" y="1236" font-family="Nunito" font-weight="800" font-size="110" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c31)">$</text>
+            <path id="p32" d="M128 1200 A62 62 0 1 0 252 1200 A62 62 0 1 0 128 1200" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c34"><rect id="c34r" x="284.6" y="1158.6" width="0" height="81.0"/></clipPath><text x="290" y="1218" font-family="Nunito" font-weight="800" font-size="54" fill="#F3F1E7" text-anchor="start" clip-path="url(#c34)">Leads that go nowhere</text>
+            <path id="p35" d="M124 1134 L256 1266" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p36" d="M256 1134 L124 1266" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p37" d="M162.1 1346.6 H217.9 M162.1 1433.4 H217.9" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p38" d="M167.68 1346.6 Q167.68 1383.8 190 1390 Q212.32 1383.8 212.32 1346.6" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p39" d="M167.68 1433.4 Q167.68 1396.2 190 1390 Q212.32 1396.2 212.32 1433.4" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p40" d="M177.6 1428.44 Q190 1414.8 202.4 1428.44" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c42"><rect id="c42r" x="284.6" y="1348.6" width="0" height="81.0"/></clipPath><text x="290" y="1408" font-family="Nunito" font-weight="800" font-size="54" fill="#F3F1E7" text-anchor="start" clip-path="url(#c42)">Waiting on referrals</text>
+            <path id="p43" d="M124 1324 L256 1456" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p44" d="M256 1324 L124 1456" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            </g>
+            <g id="s1">
+            <clipPath id="c46"><rect id="c46r" x="63.6" y="828.0" width="0" height="180.0"/></clipPath><text x="540" y="960" font-family="Nunito" font-weight="800" font-size="120" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c46)">Hear me out.</text>
+            <path id="p47" d="M250 1010 L346.7 1018.0 L443.3 1006.8 L540.0 1018.0 L636.7 1006.8 L733.3 1018.0 L830.0 1006.8" pathLength="1" stroke="#F5D35A" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            </g>
+            <g id="s2">
+            <clipPath id="c49"><rect id="c49r" x="144.0" y="386.4" width="0" height="114.0"/></clipPath><text x="540" y="470" font-family="Nunito" font-weight="800" font-size="76" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c49)">You pay $0 until</text>
+            <clipPath id="c51"><rect id="c51r" x="73.4" y="486.4" width="0" height="114.0"/></clipPath><text x="540" y="570" font-family="Nunito" font-weight="800" font-size="76" fill="#F5D35A" text-anchor="middle" clip-path="url(#c51)">you&#x27;re face-to-face</text>
+            <path id="p52" d="M350.0 785.0 A30.0 30.0 0 1 0 410.0 785.0 A30.0 30.0 0 1 0 350.0 785.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p53" d="M380 815.0 V912.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p54" d="M380 912.5 L347.5 1000.0 M380 912.5 L412.5 1000.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p55" d="M380 837.5 L337.5 892.5 M380 837.5 L435.0 862.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p56" d="M337.5 775.0 Q380 710.0 422.5 775.0 Z M330.0 775.0 H430.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p57" d="M670.0 785.0 A30.0 30.0 0 1 0 730.0 785.0 A30.0 30.0 0 1 0 670.0 785.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p58" d="M700 815.0 V912.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p59" d="M700 912.5 L667.5 1000.0 M700 912.5 L732.5 1000.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p60" d="M700 837.5 L742.5 892.5 M700 837.5 L645.0 862.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p61" d="M803.0 874.4 L860 824.0 L917.0 874.4" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p62" d="M822.8 857.6 L897.2 857.6 M833.6 848.0 L886.4 848.0 M844.4 838.4 L875.6 838.4" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p63" d="M815.0 872.0 V932.0 H905.0 V872.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p64" d="M850.4 932.0 V902.0 H869.6 V932.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p65" d="M827.6 884.0 H842.0 Q845.0 884.0 845.0 887.0 V899.0 Q845.0 902.0 842.0 902.0 H827.6 Q824.6 902.0 824.6 899.0 V887.0 Q824.6 884.0 827.6 884.0 Z M878.0 884.0 H892.4 Q895.4 884.0 895.4 887.0 V899.0 Q895.4 902.0 892.4 902.0 H878.0 Q875.0 902.0 875.0 899.0 V887.0 Q875.0 884.0 878.0 884.0 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c67"><rect id="c67r" x="328.1" y="1031.6" width="0" height="66.0"/></clipPath><text x="380" y="1080" font-family="Nunito" font-weight="800" font-size="44" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c67)">You</text>
+            <clipPath id="c69"><rect id="c69r" x="566.2" y="1031.6" width="0" height="66.0"/></clipPath><text x="700" y="1080" font-family="Nunito" font-weight="800" font-size="44" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c69)">Homeowner</text>
+            <path id="p70" d="M217.0 1222 L241.2 1248.4 L289.6 1189.0" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c72"><rect id="c72r" x="303.8" y="1171.8" width="0" height="93.0"/></clipPath><text x="310" y="1240" font-family="Nunito" font-weight="800" font-size="62" fill="#F3F1E7" text-anchor="start" clip-path="url(#c72)">High-intent</text>
+            <path id="p73" d="M217.0 1372 L241.2 1398.4 L289.6 1339.0" pathLength="1" stroke="#F5D35A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c75"><rect id="c75r" x="303.8" y="1321.8" width="0" height="93.0"/></clipPath><text x="310" y="1390" font-family="Nunito" font-weight="800" font-size="62" fill="#F3F1E7" text-anchor="start" clip-path="url(#c75)">Can afford the work</text>
+            </g>
+            <g id="s3">
+            <path id="p76" d="M710 640 A170 170 0 0 1 455.0 787.2" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p77" d="M451.0 763.2 L455.0 787.2 L479.0 789.2" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p78" d="M370 640 A170 170 0 0 1 625.0 492.8" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p79" d="M629.0 516.8 L625.0 492.8 L601.0 490.8" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p80" d="M475.0 595.0 H605.0 Q615.0 595.0 615.0 605.0 V695.0 Q615.0 705.0 605.0 705.0 H475.0 Q465.0 705.0 465.0 695.0 V605.0 Q465.0 595.0 475.0 595.0 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p81" d="M465.0 620.0 H615.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p82" d="M500.0 586.0 V603.0 M580.0 586.0 V603.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p83" d="M502.5 620.0 V705.0 M540.0 620.0 V705.0 M577.5 620.0 V705.0 M465.0 662.5 H615.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c85"><rect id="c85r" x="489.6" y="607.0" width="0" height="135.0"/></clipPath><text x="540" y="706" font-family="Nunito" font-weight="800" font-size="90" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c85)">$</text>
+            <clipPath id="c87"><rect id="c87r" x="217.0" y="831.8" width="0" height="93.0"/></clipPath><text x="540" y="900" font-family="Nunito" font-weight="800" font-size="62" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c87)">Monthly retainer</text>
+            <path id="p88" d="M390 510 L690 810" pathLength="1" stroke="#F5D35A" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p89" d="M690 510 L390 810" pathLength="1" stroke="#F5D35A" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c91"><rect id="c91r" x="105.3" y="1023.0" width="0" height="105.0"/></clipPath><text x="470" y="1100" font-family="Nunito" font-weight="800" font-size="70" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c91)">Pay per estimate</text>
+            <path id="p92" d="M818.0 1080 L848.8 1113.6 L910.4 1038.0" pathLength="1" stroke="#F5D35A" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c94"><rect id="c94r" x="286.7" y="1133.0" width="0" height="255.0"/></clipPath><text x="540" y="1320" font-family="Nunito" font-weight="900" font-size="170" fill="#F5D35A" text-anchor="middle" clip-path="url(#c94)">$150</text>
+            <clipPath id="c96"><rect id="c96r" x="301.8" y="1354.0" width="0" height="90.0"/></clipPath><text x="540" y="1420" font-family="Nunito" font-weight="800" font-size="60" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c96)">per estimate</text>
+            </g>
+            <g id="s4">
+            <clipPath id="c98"><rect id="c98r" x="73.4" y="326.4" width="0" height="114.0"/></clipPath><text x="540" y="410" font-family="Nunito" font-weight="800" font-size="76" fill="#F5D35A" text-anchor="middle" clip-path="url(#c98)">Here&#x27;s how it works</text>
+            <path id="p99" d="M230 440 L333.3 445.0 L436.7 438.0 L540.0 445.0 L643.3 438.0 L746.7 445.0 L850.0 438.0" pathLength="1" stroke="#F5D35A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p100" d="M86 600 A34 34 0 1 0 154 600 A34 34 0 1 0 86 600" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c102"><rect id="c102r" x="93.1" y="564.2" width="0" height="72.0"/></clipPath><text x="120" y="617" font-family="Nunito" font-weight="800" font-size="48" fill="#F5D35A" text-anchor="middle" clip-path="url(#c102)">1</text>
+            <path id="p103" d="M243.0 584.4 L300 534.0 L357.0 584.4" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p104" d="M262.8 567.6 L337.2 567.6 M273.6 558.0 L326.4 558.0 M284.4 548.4 L315.6 548.4" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p105" d="M255.0 582.0 V642.0 H345.0 V582.0" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p106" d="M290.4 642.0 V612.0 H309.6 V642.0" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p107" d="M267.6 594.0 H282.0 Q285.0 594.0 285.0 597.0 V609.0 Q285.0 612.0 282.0 612.0 H267.6 Q264.6 612.0 264.6 609.0 V597.0 Q264.6 594.0 267.6 594.0 Z M318.0 594.0 H332.4 Q335.4 594.0 335.4 597.0 V609.0 Q335.4 612.0 332.4 612.0 H318.0 Q315.0 612.0 315.0 609.0 V597.0 Q315.0 594.0 318.0 594.0 Z" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p108" d="M463.0 584.4 L520 534.0 L577.0 584.4" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p109" d="M482.8 567.6 L557.2 567.6 M493.6 558.0 L546.4 558.0 M504.4 548.4 L535.6 548.4" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p110" d="M475.0 582.0 V642.0 H565.0 V582.0" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p111" d="M510.4 642.0 V612.0 H529.6 V642.0" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p112" d="M487.6 594.0 H502.0 Q505.0 594.0 505.0 597.0 V609.0 Q505.0 612.0 502.0 612.0 H487.6 Q484.6 612.0 484.6 609.0 V597.0 Q484.6 594.0 487.6 594.0 Z M538.0 594.0 H552.4 Q555.4 594.0 555.4 597.0 V609.0 Q555.4 612.0 552.4 612.0 H538.0 Q535.0 612.0 535.0 609.0 V597.0 Q535.0 594.0 538.0 594.0 Z" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p113" d="M683.0 584.4 L740 534.0 L797.0 584.4" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p114" d="M702.8 567.6 L777.2 567.6 M713.6 558.0 L766.4 558.0 M724.4 548.4 L755.6 548.4" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p115" d="M695.0 582.0 V642.0 H785.0 V582.0" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p116" d="M730.4 642.0 V612.0 H749.6 V642.0" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p117" d="M707.6 594.0 H722.0 Q725.0 594.0 725.0 597.0 V609.0 Q725.0 612.0 722.0 612.0 H707.6 Q704.6 612.0 704.6 609.0 V597.0 Q704.6 594.0 707.6 594.0 Z M758.0 594.0 H772.4 Q775.4 594.0 775.4 597.0 V609.0 Q775.4 612.0 772.4 612.0 H758.0 Q755.0 612.0 755.0 609.0 V597.0 Q755.0 594.0 758.0 594.0 Z" pathLength="1" stroke="#F3F1E7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c119"><rect id="c119r" x="108.0" y="700.6" width="0" height="81.0"/></clipPath><text x="540" y="760" font-family="Nunito" font-weight="800" font-size="54" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c119)">Exclusive homeowner leads</text>
+            <path id="p120" d="M400 596 C400 476.0 640 476.0 640 590 C640 704.0 388.0 694.5 412.0 580" pathLength="1" stroke="#F5D35A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p121" d="M86 930 A34 34 0 1 0 154 930 A34 34 0 1 0 86 930" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c123"><rect id="c123r" x="93.1" y="894.2" width="0" height="72.0"/></clipPath><text x="120" y="947" font-family="Nunito" font-weight="800" font-size="48" fill="#F5D35A" text-anchor="middle" clip-path="url(#c123)">2</text>
+            <path id="p124" d="M252.5 883.75 H287.5 Q301.5 883.75 301.5 897.75 V982.25 Q301.5 996.25 287.5 996.25 H252.5 Q238.5 996.25 238.5 982.25 V897.75 Q238.5 883.75 252.5 883.75 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p125" d="M259.5 895.0 H280.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p126" d="M264.75 983.5 A5.25 5.25 0 1 0 275.25 983.5 A5.25 5.25 0 1 0 264.75 983.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p127" d="M330 940 L420 940" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p128" d="M400.7 950.5 L420 940 L400.7 929.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p129" d="M462.0 891.0 A18.0 18.0 0 1 0 498.0 891.0 A18.0 18.0 0 1 0 462.0 891.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p130" d="M480 909.0 V967.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p131" d="M480 967.5 L460.5 1020.0 M480 967.5 L499.5 1020.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p132" d="M480 922.5 L454.5 955.5 M480 922.5 L513.0 937.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p133" d="M452 888 Q480 840 508 888 M508 888 Q520 905 502 912" pathLength="1" stroke="#F5D35A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c135"><rect id="c135r" x="560.2" y="847.2" width="0" height="72.0"/></clipPath><text x="565" y="900" font-family="Nunito" font-weight="800" font-size="48" fill="#F3F1E7" text-anchor="start" clip-path="url(#c135)">We call &amp; qualify</text>
+            <path id="p136" d="M570.5 965 L584.8 980.6 L613.4 945.5" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c138"><rect id="c138r" x="624.0" y="936.0" width="0" height="60.0"/></clipPath><text x="628" y="980" font-family="Nunito" font-weight="800" font-size="40" fill="#F3F1E7" text-anchor="start" clip-path="url(#c138)">Motivated</text>
+            <path id="p139" d="M570.5 1035 L584.8 1050.6 L613.4 1015.5" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c141"><rect id="c141r" x="624.0" y="1006.0" width="0" height="60.0"/></clipPath><text x="628" y="1050" font-family="Nunito" font-weight="800" font-size="40" fill="#F3F1E7" text-anchor="start" clip-path="url(#c141)">Financially qualified</text>
+            <path id="p142" d="M86 1270 A34 34 0 1 0 154 1270 A34 34 0 1 0 86 1270" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c144"><rect id="c144r" x="93.1" y="1234.2" width="0" height="72.0"/></clipPath><text x="120" y="1287" font-family="Nunito" font-weight="800" font-size="48" fill="#F5D35A" text-anchor="middle" clip-path="url(#c144)">3</text>
+            <path id="p145" d="M240.8 1226.4 A19.200000000000003 19.200000000000003 0 1 0 279.2 1226.4 A19.200000000000003 19.200000000000003 0 1 0 240.8 1226.4" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p146" d="M260 1245.6 V1308.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p147" d="M260 1308.0 L239.2 1364.0 M260 1308.0 L280.8 1364.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p148" d="M260 1260.0 L232.8 1295.2 M260 1260.0 L295.2 1276.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p149" d="M337.25 1278.3 L380 1240.5 L422.75 1278.3" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p150" d="M352.1 1265.7 L407.9 1265.7 M360.2 1258.5 L399.8 1258.5 M368.3 1251.3 L391.7 1251.3" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p151" d="M346.25 1276.5 V1321.5 H413.75 V1276.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p152" d="M372.8 1321.5 V1299.0 H387.2 V1321.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p153" d="M356.45 1285.5 H365.75 Q368.75 1285.5 368.75 1288.5 V1296.0 Q368.75 1299.0 365.75 1299.0 H356.45 Q353.45 1299.0 353.45 1296.0 V1288.5 Q353.45 1285.5 356.45 1285.5 Z M394.25 1285.5 H403.55 Q406.55 1285.5 406.55 1288.5 V1296.0 Q406.55 1299.0 403.55 1299.0 H394.25 Q391.25 1299.0 391.25 1296.0 V1288.5 Q391.25 1285.5 394.25 1285.5 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p154" d="M470 1280 L580 1280" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p155" d="M560.7 1290.5 L580 1280 L560.7 1269.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p156" d="M687.5 1207.5 H892.5 Q902.5 1207.5 902.5 1217.5 V1362.5 Q902.5 1372.5 892.5 1372.5 H687.5 Q677.5 1372.5 677.5 1362.5 V1217.5 Q677.5 1207.5 687.5 1207.5 Z" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p157" d="M677.5 1245.0 H902.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p158" d="M730.0 1194.0 V1219.5 M850.0 1194.0 V1219.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p159" d="M722.5 1245.0 V1372.5 M767.5 1245.0 V1372.5 M812.5 1245.0 V1372.5 M857.5 1245.0 V1372.5 M677.5 1287.5 H902.5 M677.5 1330.0 H902.5" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p160" d="M802.0 1330 L815.2 1344.4 L841.6 1312.0" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c162"><rect id="c162r" x="676.1" y="1380.6" width="0" height="81.0"/></clipPath><text x="790" y="1440" font-family="Nunito" font-weight="800" font-size="54" fill="#F5D35A" text-anchor="middle" clip-path="url(#c162)">Booked</text>
+            <clipPath id="c164"><rect id="c164r" x="109.4" y="1397.2" width="0" height="72.0"/></clipPath><text x="300" y="1450" font-family="Nunito" font-weight="800" font-size="48" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c164)">Ready to buy</text>
+            </g>
+            <g id="s5">
+            <clipPath id="c166"><rect id="c166r" x="88.5" y="443.0" width="0" height="105.0"/></clipPath><text x="540" y="520" font-family="Nunito" font-weight="800" font-size="70" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c166)">Only pay when you&#x27;re</text>
+            <clipPath id="c168"><rect id="c168r" x="158.9" y="514.4" width="0" height="144.0"/></clipPath><text x="540" y="620" font-family="Nunito" font-weight="900" font-size="96" fill="#F5D35A" text-anchor="middle" clip-path="url(#c168)">face-to-face</text>
+            <path id="p169" d="M371.2 869.6 A28.799999999999997 28.799999999999997 0 1 0 428.8 869.6 A28.799999999999997 28.799999999999997 0 1 0 371.2 869.6" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p170" d="M400 898.4 V992.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p171" d="M400 992.0 L368.8 1076.0 M400 992.0 L431.2 1076.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p172" d="M400 920.0 L359.2 972.8 M400 920.0 L452.8 944.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p173" d="M359.2 860.0 Q400 797.6 440.8 860.0 Z M352.0 860.0 H448.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p174" d="M651.2 869.6 A28.799999999999997 28.799999999999997 0 1 0 708.8 869.6 A28.799999999999997 28.799999999999997 0 1 0 651.2 869.6" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p175" d="M680 898.4 V992.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p176" d="M680 992.0 L648.8 1076.0 M680 992.0 L711.2 1076.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p177" d="M680 920.0 L720.8 972.8 M680 920.0 L627.2 944.0" pathLength="1" stroke="#F3F1E7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c179"><rect id="c179r" x="142.6" y="1220.8" width="0" height="108.0"/></clipPath><text x="540" y="1300" font-family="Nunito" font-weight="800" font-size="72" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c179)">$150 per estimate</text>
+            <path id="p180" d="M260 1340 L353.3 1346.0 L446.7 1337.6 L540.0 1346.0 L633.3 1337.6 L726.7 1346.0 L820.0 1337.6" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            </g>
+            <g id="s6">
+            <clipPath id="c182"><rect id="c182r" x="8.6" y="390.8" width="0" height="108.0"/></clipPath><text x="540" y="470" font-family="Nunito" font-weight="800" font-size="72" fill="#F5D35A" text-anchor="middle" clip-path="url(#c182)">Is your area available?</text>
+            <path id="p183" d="M160 505 L286.7 511.0 L413.3 502.6 L540.0 511.0 L666.7 502.6 L793.3 511.0 L920.0 502.6" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p184" d="M318 590 H762 Q780 590 780 608 V902 Q780 920 762 920 H318 Q300 920 300 902 V608 Q300 590 318 590 Z" pathLength="1" stroke="#F3F1E7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p185" d="M300 700 Q450 680 540 760 T780 790" pathLength="1" stroke="#F3F1E7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p186" d="M440 590 Q470 760 420 920" pathLength="1" stroke="#F3F1E7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p187" d="M620 590 L660 920" pathLength="1" stroke="#F3F1E7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p188" d="M560 783.0 C533.0 738.0 513.2 711.0 513.2 684.0 A46.800000000000004 46.800000000000004 0 1 1 606.8 684.0 C606.8 711.0 587.0 738.0 560 783.0 Z" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p189" d="M543.8 684.0 A16.2 16.2 0 1 0 576.2 684.0 A16.2 16.2 0 1 0 543.8 684.0" pathLength="1" stroke="#F5D35A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c191"><rect id="c191r" x="101.7" y="1001.8" width="0" height="93.0"/></clipPath><text x="540" y="1070" font-family="Nunito" font-weight="800" font-size="62" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c191)">1 contractor per trade</text>
+            <clipPath id="c193"><rect id="c193r" x="370.7" y="1081.8" width="0" height="93.0"/></clipPath><text x="540" y="1150" font-family="Nunito" font-weight="800" font-size="62" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c193)">per area</text>
+            <path id="p194" d="M540 1200 L540 1300" pathLength="1" stroke="#F5D35A" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <path id="p195" d="M525.6 1273.7 L540 1300 L554.4 1273.7" pathLength="1" stroke="#F5D35A" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            <clipPath id="c197"><rect id="c197r" x="217.5" y="1305.0" width="0" height="75.0"/></clipPath><text x="540" y="1360" font-family="Nunito" font-weight="800" font-size="50" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c197)">Tap the button below</text>
+            <clipPath id="c199"><rect id="c199r" x="162.5" y="1430.6" width="0" height="156.0"/></clipPath><text x="540" y="1545" font-family="Caveat" font-weight="700" font-size="104" fill="#F3F1E7" text-anchor="middle" clip-path="url(#c199)">VoxFlow Media</text>
+            <path id="p200" d="M300 1570 L380.0 1575.0 L460.0 1568.0 L540.0 1575.0 L620.0 1568.0 L700.0 1575.0 L780.0 1568.0" pathLength="1" stroke="#F5D35A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1 1;stroke-dashoffset:1"/>
+            </g>
+          </g>
+        </svg>
+        <div id="wipe"><img src="assets/board.jpg" alt="" /></div>
+        <div id="eraser"><div class="wood"></div><div class="felt"></div></div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s6", {opacity: 1}, 0);
+      tl.set("#s5", {opacity: 1}, 0);
+      tl.set("#s4", {opacity: 1}, 0);
+      tl.set("#s3", {opacity: 1}, 0);
+      tl.set("#s2", {opacity: 1}, 0);
+      tl.set("#s1", {opacity: 1}, 0);
+      tl.to("#c2r", {attr: {width: 540.2}, duration: 0.500, ease: "none"}, 0.050);
+      tl.to("#c4r", {attr: {width: 876.7}, duration: 0.750, ease: "none"}, 0.450);
+      tl.to("#p5", {strokeDashoffset: 0, duration: 0.130, ease: "power1.inOut"}, 0.820);
+      tl.to("#p6", {strokeDashoffset: 0, duration: 0.130, ease: "power1.inOut"}, 0.950);
+      tl.to("#p7", {strokeDashoffset: 0, duration: 0.130, ease: "power1.inOut"}, 1.080);
+      tl.to("#p8", {strokeDashoffset: 0, duration: 0.130, ease: "power1.inOut"}, 1.210);
+      tl.to("#p9", {strokeDashoffset: 0, duration: 0.130, ease: "power1.inOut"}, 1.340);
+      tl.to("#c11r", {attr: {width: 213.0}, duration: 0.350, ease: "none"}, 1.220);
+      tl.to("#p12", {strokeDashoffset: 0, duration: 0.275, ease: "power1.inOut"}, 1.620);
+      tl.to("#p13", {strokeDashoffset: 0, duration: 0.275, ease: "power1.inOut"}, 1.895);
+      tl.to("#c15r", {attr: {width: 294.8}, duration: 0.400, ease: "none"}, 1.970);
+      tl.to("#p16", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 2.500);
+      tl.to("#p17", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 2.650);
+      tl.to("#p18", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 2.800);
+      tl.to("#p19", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 2.950);
+      tl.to("#c21r", {attr: {width: 376.6}, duration: 0.450, ease: "none"}, 2.900);
+      tl.to("#p22", {strokeDashoffset: 0, duration: 0.700, ease: "power1.inOut"}, 4.660);
+      tl.to("#p23", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 6.700);
+      tl.to("#p24", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 6.850);
+      tl.to("#p25", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 7.000);
+      tl.to("#c27r", {attr: {width: 495.7}, duration: 0.600, ease: "none"}, 6.900);
+      tl.to("#p28", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 7.430);
+      tl.to("#p29", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 7.580);
+      tl.to("#c31r", {attr: {width: 123.2}, duration: 0.300, ease: "none"}, 8.780);
+      tl.to("#p32", {strokeDashoffset: 0, duration: 0.350, ease: "power1.inOut"}, 8.880);
+      tl.to("#c34r", {attr: {width: 730.1}, duration: 0.600, ease: "none"}, 8.980);
+      tl.to("#p35", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 10.190);
+      tl.to("#p36", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 10.340);
+      tl.to("#p37", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 10.900);
+      tl.to("#p38", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 11.013);
+      tl.to("#p39", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 11.125);
+      tl.to("#p40", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 11.238);
+      tl.to("#c42r", {attr: {width: 696.6}, duration: 0.600, ease: "none"}, 11.100);
+      tl.to("#p43", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 11.810);
+      tl.to("#p44", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 11.960);
+      tl.to("#c46r", {attr: {width: 952.8}, duration: 0.600, ease: "none"}, 14.830);
+      tl.to("#p47", {strokeDashoffset: 0, duration: 0.400, ease: "power1.inOut"}, 15.380);
+      tl.to("#c49r", {attr: {width: 791.9}, duration: 0.550, ease: "none"}, 16.252);
+      tl.to("#c51r", {attr: {width: 933.3}, duration: 0.700, ease: "none"}, 16.980);
+      tl.to("#p52", {strokeDashoffset: 0, duration: 0.140, ease: "power1.inOut"}, 17.920);
+      tl.to("#p53", {strokeDashoffset: 0, duration: 0.140, ease: "power1.inOut"}, 18.060);
+      tl.to("#p54", {strokeDashoffset: 0, duration: 0.140, ease: "power1.inOut"}, 18.200);
+      tl.to("#p55", {strokeDashoffset: 0, duration: 0.140, ease: "power1.inOut"}, 18.340);
+      tl.to("#p56", {strokeDashoffset: 0, duration: 0.140, ease: "power1.inOut"}, 18.480);
+      tl.to("#p57", {strokeDashoffset: 0, duration: 0.175, ease: "power1.inOut"}, 18.270);
+      tl.to("#p58", {strokeDashoffset: 0, duration: 0.175, ease: "power1.inOut"}, 18.445);
+      tl.to("#p59", {strokeDashoffset: 0, duration: 0.175, ease: "power1.inOut"}, 18.620);
+      tl.to("#p60", {strokeDashoffset: 0, duration: 0.175, ease: "power1.inOut"}, 18.795);
+      tl.to("#p61", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 18.520);
+      tl.to("#p62", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 18.640);
+      tl.to("#p63", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 18.760);
+      tl.to("#p64", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 18.880);
+      tl.to("#p65", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 19.000);
+      tl.to("#c67r", {attr: {width: 103.8}, duration: 0.200, ease: "none"}, 18.520);
+      tl.to("#c69r", {attr: {width: 267.5}, duration: 0.400, ease: "none"}, 18.820);
+      tl.to("#p70", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 19.360);
+      tl.to("#c72r", {attr: {width: 453.8}, duration: 0.450, ease: "none"}, 19.510);
+      tl.to("#p73", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 21.820);
+      tl.to("#c75r", {attr: {width: 761.4}, duration: 0.600, ease: "none"}, 21.970);
+      tl.to("#p76", {strokeDashoffset: 0, duration: 0.138, ease: "power1.inOut"}, 23.580);
+      tl.to("#p77", {strokeDashoffset: 0, duration: 0.138, ease: "power1.inOut"}, 23.717);
+      tl.to("#p78", {strokeDashoffset: 0, duration: 0.138, ease: "power1.inOut"}, 23.855);
+      tl.to("#p79", {strokeDashoffset: 0, duration: 0.138, ease: "power1.inOut"}, 23.992);
+      tl.to("#p80", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 23.680);
+      tl.to("#p81", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 23.805);
+      tl.to("#p82", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 23.930);
+      tl.to("#p83", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 24.055);
+      tl.to("#c85r", {attr: {width: 100.8}, duration: 0.200, ease: "none"}, 23.930);
+      tl.to("#c87r", {attr: {width: 646.0}, duration: 0.500, ease: "none"}, 23.880);
+      tl.to("#p88", {strokeDashoffset: 0, duration: 0.175, ease: "power1.inOut"}, 24.290);
+      tl.to("#p89", {strokeDashoffset: 0, duration: 0.175, ease: "power1.inOut"}, 24.465);
+      tl.to("#c91r", {attr: {width: 729.4}, duration: 0.550, ease: "none"}, 24.686);
+      tl.to("#p92", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 25.236);
+      tl.to("#c94r", {attr: {width: 506.6}, duration: 0.450, ease: "none"}, 25.580);
+      tl.to("#c96r", {attr: {width: 476.4}, duration: 0.400, ease: "none"}, 25.930);
+      tl.to("#c98r", {attr: {width: 933.3}, duration: 0.600, ease: "none"}, 26.816);
+      tl.to("#p99", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 27.316);
+      tl.to("#p100", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 27.828);
+      tl.to("#c102r", {attr: {width: 53.8}, duration: 0.200, ease: "none"}, 27.978);
+      tl.to("#p103", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.028);
+      tl.to("#p104", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.128);
+      tl.to("#p105", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.228);
+      tl.to("#p106", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.328);
+      tl.to("#p107", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.428);
+      tl.to("#p108", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.278);
+      tl.to("#p109", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.378);
+      tl.to("#p110", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.478);
+      tl.to("#p111", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.578);
+      tl.to("#p112", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.678);
+      tl.to("#p113", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.528);
+      tl.to("#p114", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.628);
+      tl.to("#p115", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.728);
+      tl.to("#p116", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.828);
+      tl.to("#p117", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 28.928);
+      tl.to("#c119r", {attr: {width: 864.0}, duration: 0.700, ease: "none"}, 29.660);
+      tl.to("#p120", {strokeDashoffset: 0, duration: 0.450, ease: "power1.inOut"}, 30.260);
+      tl.to("#p121", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 32.340);
+      tl.to("#c123r", {attr: {width: 53.8}, duration: 0.200, ease: "none"}, 32.490);
+      tl.to("#p124", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 32.540);
+      tl.to("#p125", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 32.690);
+      tl.to("#p126", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 32.840);
+      tl.to("#p127", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 32.890);
+      tl.to("#p128", {strokeDashoffset: 0, duration: 0.100, ease: "power1.inOut"}, 32.990);
+      tl.to("#p129", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 33.040);
+      tl.to("#p130", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 33.165);
+      tl.to("#p131", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 33.290);
+      tl.to("#p132", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 33.415);
+      tl.to("#p133", {strokeDashoffset: 0, duration: 0.250, ease: "power1.inOut"}, 33.440);
+      tl.to("#c135r", {attr: {width: 529.9}, duration: 0.500, ease: "none"}, 33.240);
+      tl.to("#p136", {strokeDashoffset: 0, duration: 0.250, ease: "power1.inOut"}, 34.300);
+      tl.to("#c138r", {attr: {width: 243.2}, duration: 0.350, ease: "none"}, 34.400);
+      tl.to("#p139", {strokeDashoffset: 0, duration: 0.250, ease: "power1.inOut"}, 36.000);
+      tl.to("#c141r", {attr: {width: 540.8}, duration: 0.550, ease: "none"}, 36.100);
+      tl.to("#p142", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 39.480);
+      tl.to("#c144r", {attr: {width: 53.8}, duration: 0.200, ease: "none"}, 39.630);
+      tl.to("#p145", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 39.630);
+      tl.to("#p146", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 39.742);
+      tl.to("#p147", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 39.855);
+      tl.to("#p148", {strokeDashoffset: 0, duration: 0.113, ease: "power1.inOut"}, 39.967);
+      tl.to("#p149", {strokeDashoffset: 0, duration: 0.080, ease: "power1.inOut"}, 39.780);
+      tl.to("#p150", {strokeDashoffset: 0, duration: 0.080, ease: "power1.inOut"}, 39.860);
+      tl.to("#p151", {strokeDashoffset: 0, duration: 0.080, ease: "power1.inOut"}, 39.940);
+      tl.to("#p152", {strokeDashoffset: 0, duration: 0.080, ease: "power1.inOut"}, 40.020);
+      tl.to("#p153", {strokeDashoffset: 0, duration: 0.080, ease: "power1.inOut"}, 40.100);
+      tl.to("#p154", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 40.080);
+      tl.to("#p155", {strokeDashoffset: 0, duration: 0.125, ease: "power1.inOut"}, 40.205);
+      tl.to("#p156", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 40.230);
+      tl.to("#p157", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 40.380);
+      tl.to("#p158", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 40.530);
+      tl.to("#p159", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 40.680);
+      tl.to("#p160", {strokeDashoffset: 0, duration: 0.250, ease: "power1.inOut"}, 41.330);
+      tl.to("#c162r", {attr: {width: 227.9}, duration: 0.350, ease: "none"}, 41.430);
+      tl.to("#c164r", {attr: {width: 381.1}, duration: 0.450, ease: "none"}, 43.620);
+      tl.to("#c166r", {attr: {width: 903.0}, duration: 0.600, ease: "none"}, 48.360);
+      tl.to("#c168r", {attr: {width: 762.2}, duration: 0.500, ease: "none"}, 49.540);
+      tl.to("#p169", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 45.840);
+      tl.to("#p170", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 45.960);
+      tl.to("#p171", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 46.080);
+      tl.to("#p172", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 46.200);
+      tl.to("#p173", {strokeDashoffset: 0, duration: 0.120, ease: "power1.inOut"}, 46.320);
+      tl.to("#p174", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 46.140);
+      tl.to("#p175", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 46.290);
+      tl.to("#p176", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 46.440);
+      tl.to("#p177", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 46.590);
+      tl.to("#c179r", {attr: {width: 794.9}, duration: 0.600, ease: "none"}, 47.320);
+      tl.to("#p180", {strokeDashoffset: 0, duration: 0.300, ease: "power1.inOut"}, 47.920);
+      tl.to("#c182r", {attr: {width: 1062.7}, duration: 0.700, ease: "none"}, 51.329);
+      tl.to("#p183", {strokeDashoffset: 0, duration: 0.350, ease: "power1.inOut"}, 52.029);
+      tl.to("#p184", {strokeDashoffset: 0, duration: 0.225, ease: "power1.inOut"}, 51.429);
+      tl.to("#p185", {strokeDashoffset: 0, duration: 0.225, ease: "power1.inOut"}, 51.654);
+      tl.to("#p186", {strokeDashoffset: 0, duration: 0.225, ease: "power1.inOut"}, 51.879);
+      tl.to("#p187", {strokeDashoffset: 0, duration: 0.225, ease: "power1.inOut"}, 52.104);
+      tl.to("#p188", {strokeDashoffset: 0, duration: 0.225, ease: "power1.inOut"}, 52.840);
+      tl.to("#p189", {strokeDashoffset: 0, duration: 0.225, ease: "power1.inOut"}, 53.065);
+      tl.to("#c191r", {attr: {width: 876.7}, duration: 0.550, ease: "none"}, 54.900);
+      tl.to("#c193r", {attr: {width: 338.5}, duration: 0.350, ease: "none"}, 56.820);
+      tl.to("#p194", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 51.320);
+      tl.to("#p195", {strokeDashoffset: 0, duration: 0.150, ease: "power1.inOut"}, 51.470);
+      tl.to("#c197r", {attr: {width: 645.0}, duration: 0.500, ease: "none"}, 51.520);
+      tl.to("#c199r", {attr: {width: 755.0}, duration: 0.800, ease: "none"}, 57.520);
+      tl.to("#p200", {strokeDashoffset: 0, duration: 0.350, ease: "power1.inOut"}, 58.320);
+      tl.fromTo("#wipe", {clipPath: "inset(0px 1080px 0px 0px)", visibility: "visible"}, {clipPath: "inset(0px 0px 0px 0px)", duration: 0.42, ease: "power1.inOut", immediateRender: false}, 14.380);
+      tl.set("#s0", {opacity: 0.018}, 14.800); tl.set("#wipe", {visibility: "hidden"}, 14.800);
+      tl.fromTo("#eraser", {x: -260, y: 520, visibility: "visible"}, {x: 1100, duration: 0.42, ease: "power1.inOut", immediateRender: false}, 14.380);
+      tl.to("#eraser", {y: 1300, duration: 0.105, yoyo: true, repeat: 3, ease: "sine.inOut"}, 14.380);
+      tl.set("#eraser", {visibility: "hidden"}, 14.800);
+      tl.fromTo("#wipe", {clipPath: "inset(0px 1080px 0px 0px)", visibility: "visible"}, {clipPath: "inset(0px 0px 0px 0px)", duration: 0.42, ease: "power1.inOut", immediateRender: false}, 15.802);
+      tl.set("#s1", {opacity: 0.018}, 16.222); tl.set("#wipe", {visibility: "hidden"}, 16.222);
+      tl.set("#s0", {opacity: 0}, 16.222);
+      tl.fromTo("#eraser", {x: -260, y: 520, visibility: "visible"}, {x: 1100, duration: 0.42, ease: "power1.inOut", immediateRender: false}, 15.802);
+      tl.to("#eraser", {y: 1300, duration: 0.105, yoyo: true, repeat: 3, ease: "sine.inOut"}, 15.802);
+      tl.set("#eraser", {visibility: "hidden"}, 16.222);
+      tl.fromTo("#wipe", {clipPath: "inset(0px 1080px 0px 0px)", visibility: "visible"}, {clipPath: "inset(0px 0px 0px 0px)", duration: 0.42, ease: "power1.inOut", immediateRender: false}, 23.180);
+      tl.set("#s2", {opacity: 0.018}, 23.600); tl.set("#wipe", {visibility: "hidden"}, 23.600);
+      tl.set("#s1", {opacity: 0}, 23.600);
+      tl.fromTo("#eraser", {x: -260, y: 520, visibility: "visible"}, {x: 1100, duration: 0.42, ease: "power1.inOut", immediateRender: false}, 23.180);
+      tl.to("#eraser", {y: 1300, duration: 0.105, yoyo: true, repeat: 3, ease: "sine.inOut"}, 23.180);
+      tl.set("#eraser", {visibility: "hidden"}, 23.600);
+      tl.fromTo("#wipe", {clipPath: "inset(0px 1080px 0px 0px)", visibility: "visible"}, {clipPath: "inset(0px 0px 0px 0px)", duration: 0.42, ease: "power1.inOut", immediateRender: false}, 26.416);
+      tl.set("#s3", {opacity: 0.018}, 26.836); tl.set("#wipe", {visibility: "hidden"}, 26.836);
+      tl.set("#s2", {opacity: 0}, 26.836);
+      tl.fromTo("#eraser", {x: -260, y: 520, visibility: "visible"}, {x: 1100, duration: 0.42, ease: "power1.inOut", immediateRender: false}, 26.416);
+      tl.to("#eraser", {y: 1300, duration: 0.105, yoyo: true, repeat: 3, ease: "sine.inOut"}, 26.416);
+      tl.set("#eraser", {visibility: "hidden"}, 26.836);
+      tl.fromTo("#wipe", {clipPath: "inset(0px 1080px 0px 0px)", visibility: "visible"}, {clipPath: "inset(0px 0px 0px 0px)", duration: 0.42, ease: "power1.inOut", immediateRender: false}, 44.714);
+      tl.set("#s4", {opacity: 0.018}, 45.134); tl.set("#wipe", {visibility: "hidden"}, 45.134);
+      tl.set("#s3", {opacity: 0}, 45.134);
+      tl.fromTo("#eraser", {x: -260, y: 520, visibility: "visible"}, {x: 1100, duration: 0.42, ease: "power1.inOut", immediateRender: false}, 44.714);
+      tl.to("#eraser", {y: 1300, duration: 0.105, yoyo: true, repeat: 3, ease: "sine.inOut"}, 44.714);
+      tl.set("#eraser", {visibility: "hidden"}, 45.134);
+      tl.fromTo("#wipe", {clipPath: "inset(0px 1080px 0px 0px)", visibility: "visible"}, {clipPath: "inset(0px 0px 0px 0px)", duration: 0.42, ease: "power1.inOut", immediateRender: false}, 50.929);
+      tl.set("#s5", {opacity: 0.018}, 51.349); tl.set("#wipe", {visibility: "hidden"}, 51.349);
+      tl.set("#s4", {opacity: 0}, 51.349);
+      tl.fromTo("#eraser", {x: -260, y: 520, visibility: "visible"}, {x: 1100, duration: 0.42, ease: "power1.inOut", immediateRender: false}, 50.929);
+      tl.to("#eraser", {y: 1300, duration: 0.105, yoyo: true, repeat: 3, ease: "sine.inOut"}, 50.929);
+      tl.set("#eraser", {visibility: "hidden"}, 51.349);
+      tl.fromTo("#cam", {scale: 1.0}, {scale: 1.035, duration: 59.17, ease: "none"}, 0);
+      tl.to("#cam", {x: 0.0, y: 2.5, duration: 1.6, ease: "sine.inOut"}, 0.00);
+      tl.to("#cam", {x: 2.2, y: -0.8, duration: 2.0, ease: "sine.inOut"}, 1.60);
+      tl.to("#cam", {x: -3.0, y: -2.0, duration: 1.5, ease: "sine.inOut"}, 3.60);
+      tl.to("#cam", {x: 1.7, y: 2.1, duration: 1.23, ease: "sine.inOut"}, 5.10);
+      tl.to("#cam", {x: 0.7, y: 0.6, duration: 1.8, ease: "sine.inOut"}, 6.33);
+      tl.to("#cam", {x: -2.6, y: -2.5, duration: 1.92, ease: "sine.inOut"}, 8.13);
+      tl.to("#cam", {x: 2.8, y: 1.0, duration: 1.32, ease: "sine.inOut"}, 10.05);
+      tl.to("#cam", {x: -1.1, y: 1.9, duration: 1.35, ease: "sine.inOut"}, 11.37);
+      tl.to("#cam", {x: -1.3, y: -2.2, duration: 1.94, ease: "sine.inOut"}, 12.72);
+      tl.to("#cam", {x: 2.9, y: -0.4, duration: 1.76, ease: "sine.inOut"}, 14.66);
+      tl.to("#cam", {x: -2.5, y: 2.5, duration: 1.22, ease: "sine.inOut"}, 16.42);
+      tl.to("#cam", {x: 0.5, y: -1.2, duration: 1.54, ease: "sine.inOut"}, 17.64);
+      tl.to("#cam", {x: 1.9, y: -1.7, duration: 2.0, ease: "sine.inOut"}, 19.18);
+      tl.to("#cam", {x: -3.0, y: 2.3, duration: 1.56, ease: "sine.inOut"}, 21.18);
+      tl.to("#cam", {x: 2.1, y: 0.3, duration: 1.21, ease: "sine.inOut"}, 22.74);
+      tl.to("#cam", {x: 0.2, y: -2.4, duration: 1.74, ease: "sine.inOut"}, 23.95);
+      tl.to("#cam", {x: -2.3, y: 1.3, duration: 1.95, ease: "sine.inOut"}, 25.69);
+      tl.to("#cam", {x: 3.0, y: 1.6, duration: 1.37, ease: "sine.inOut"}, 27.64);
+      tl.to("#cam", {x: -1.6, y: -2.3, duration: 1.31, ease: "sine.inOut"}, 29.01);
+      tl.to("#cam", {x: -0.8, y: -0.1, duration: 1.91, ease: "sine.inOut"}, 30.32);
+      tl.to("#cam", {x: 2.7, y: 2.4, duration: 1.81, ease: "sine.inOut"}, 32.23);
+      tl.to("#cam", {x: -2.8, y: -1.5, duration: 1.24, ease: "sine.inOut"}, 34.04);
+      tl.to("#cam", {x: 1.0, y: -1.4, duration: 1.48, ease: "sine.inOut"}, 35.28);
+      tl.to("#cam", {x: 1.5, y: 2.4, duration: 1.99, ease: "sine.inOut"}, 36.76);
+      tl.to("#cam", {x: -2.9, y: -0.1, duration: 1.62, ease: "sine.inOut"}, 38.75);
+      tl.to("#cam", {x: 2.4, y: -2.3, duration: 1.2, ease: "sine.inOut"}, 40.37);
+      tl.to("#cam", {x: -0.3, y: 1.6, duration: 1.69, ease: "sine.inOut"}, 41.57);
+      tl.to("#cam", {x: -2.0, y: 1.3, duration: 1.98, ease: "sine.inOut"}, 43.26);
+      tl.to("#cam", {x: 3.0, y: -2.4, duration: 1.42, ease: "sine.inOut"}, 45.24);
+      tl.to("#cam", {x: -2.0, y: 0.3, duration: 1.27, ease: "sine.inOut"}, 46.66);
+      tl.to("#cam", {x: -0.3, y: 2.2, duration: 1.87, ease: "sine.inOut"}, 47.93);
+      tl.to("#cam", {x: 2.5, y: -1.8, duration: 1.86, ease: "sine.inOut"}, 49.80);
+      tl.to("#cam", {x: -2.9, y: -1.1, duration: 1.26, ease: "sine.inOut"}, 51.66);
+      tl.to("#cam", {x: 1.4, y: 2.5, duration: 1.43, ease: "sine.inOut"}, 52.92);
+      tl.to("#cam", {x: 1.0, y: -0.5, duration: 1.98, ease: "sine.inOut"}, 54.35);
+      tl.to("#cam", {x: -2.8, y: -2.2, duration: 1.68, ease: "sine.inOut"}, 56.33);
+      tl.to("#cam", {x: 2.7, y: 1.9, duration: 1.2, ease: "sine.inOut"}, 58.01);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

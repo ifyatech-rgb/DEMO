@@ -1,0 +1,1028 @@
+[
+ {
+  "text": "If",
+  "start": 0.0,
+  "end": 0.36,
+  "p": 0.647
+ },
+ {
+  "text": "you're",
+  "start": 0.36,
+  "end": 0.6,
+  "p": 0.953
+ },
+ {
+  "text": "a",
+  "start": 0.6,
+  "end": 0.82,
+  "p": 0.994
+ },
+ {
+  "text": "roofer,",
+  "start": 0.82,
+  "end": 1.3,
+  "p": 0.991
+ },
+ {
+  "text": "remodeler,",
+  "start": 1.62,
+  "end": 2.3,
+  "p": 0.954
+ },
+ {
+  "text": "or",
+  "start": 2.36,
+  "end": 2.5,
+  "p": 0.996
+ },
+ {
+  "text": "any",
+  "start": 2.5,
+  "end": 2.7,
+  "p": 0.991
+ },
+ {
+  "text": "home",
+  "start": 2.7,
+  "end": 2.94,
+  "p": 0.988
+ },
+ {
+  "text": "service",
+  "start": 2.94,
+  "end": 3.32,
+  "p": 0.967
+ },
+ {
+  "text": "company",
+  "start": 3.32,
+  "end": 3.86,
+  "p": 0.998
+ },
+ {
+  "text": "doing",
+  "start": 3.86,
+  "end": 4.4,
+  "p": 0.785
+ },
+ {
+  "text": "over",
+  "start": 4.4,
+  "end": 4.66,
+  "p": 0.995
+ },
+ {
+  "text": "half",
+  "start": 4.66,
+  "end": 4.92,
+  "p": 0.964
+ },
+ {
+  "text": "a",
+  "start": 4.92,
+  "end": 5.14,
+  "p": 0.965
+ },
+ {
+  "text": "million",
+  "start": 5.14,
+  "end": 5.36,
+  "p": 0.998
+ },
+ {
+  "text": "a",
+  "start": 5.36,
+  "end": 5.58,
+  "p": 0.994
+ },
+ {
+  "text": "year",
+  "start": 5.58,
+  "end": 5.9,
+  "p": 0.999
+ },
+ {
+  "text": "who's",
+  "start": 5.9,
+  "end": 6.28,
+  "p": 0.727
+ },
+ {
+  "text": "tired",
+  "start": 6.28,
+  "end": 6.5,
+  "p": 0.991
+ },
+ {
+  "text": "of",
+  "start": 6.5,
+  "end": 6.7,
+  "p": 0.998
+ },
+ {
+  "text": "chasing",
+  "start": 6.7,
+  "end": 7.08,
+  "p": 0.998
+ },
+ {
+  "text": "dead",
+  "start": 7.08,
+  "end": 7.4,
+  "p": 0.992
+ },
+ {
+  "text": "-end",
+  "start": 7.4,
+  "end": 7.62,
+  "p": 0.863
+ },
+ {
+  "text": "leads,",
+  "start": 7.62,
+  "end": 8.12,
+  "p": 0.985
+ },
+ {
+  "text": "tired",
+  "start": 8.4,
+  "end": 8.6,
+  "p": 0.982
+ },
+ {
+  "text": "of",
+  "start": 8.6,
+  "end": 8.78,
+  "p": 0.999
+ },
+ {
+  "text": "buying",
+  "start": 8.78,
+  "end": 9.08,
+  "p": 0.999
+ },
+ {
+  "text": "leads",
+  "start": 9.08,
+  "end": 9.46,
+  "p": 0.997
+ },
+ {
+  "text": "that",
+  "start": 9.46,
+  "end": 9.66,
+  "p": 0.997
+ },
+ {
+  "text": "go",
+  "start": 9.66,
+  "end": 9.84,
+  "p": 0.998
+ },
+ {
+  "text": "nowhere,",
+  "start": 9.84,
+  "end": 10.24,
+  "p": 0.984
+ },
+ {
+  "text": "tired",
+  "start": 10.48,
+  "end": 10.7,
+  "p": 0.978
+ },
+ {
+  "text": "of",
+  "start": 10.7,
+  "end": 10.9,
+  "p": 0.998
+ },
+ {
+  "text": "waiting",
+  "start": 10.9,
+  "end": 11.22,
+  "p": 0.997
+ },
+ {
+  "text": "on",
+  "start": 11.22,
+  "end": 11.46,
+  "p": 0.998
+ },
+ {
+  "text": "referrals",
+  "start": 11.46,
+  "end": 12.0,
+  "p": 0.993
+ },
+ {
+  "text": "just",
+  "start": 12.0,
+  "end": 12.66,
+  "p": 0.888
+ },
+ {
+  "text": "to",
+  "start": 12.66,
+  "end": 12.86,
+  "p": 0.999
+ },
+ {
+  "text": "keep",
+  "start": 12.86,
+  "end": 13.02,
+  "p": 0.999
+ },
+ {
+  "text": "your",
+  "start": 13.02,
+  "end": 13.26,
+  "p": 0.997
+ },
+ {
+  "text": "pipeline",
+  "start": 13.26,
+  "end": 13.64,
+  "p": 0.994
+ },
+ {
+  "text": "alive,",
+  "start": 13.64,
+  "end": 14.16,
+  "p": 0.988
+ },
+ {
+  "text": "then",
+  "start": 14.38,
+  "end": 14.56,
+  "p": 0.983
+ },
+ {
+  "text": "hear",
+  "start": 14.56,
+  "end": 14.8,
+  "p": 0.992
+ },
+ {
+  "text": "me",
+  "start": 14.8,
+  "end": 15.02,
+  "p": 0.999
+ },
+ {
+  "text": "out.",
+  "start": 15.02,
+  "end": 15.36,
+  "p": 0.999
+ },
+ {
+  "text": "Don't",
+  "start": 15.8,
+  "end": 16.04,
+  "p": 0.996
+ },
+ {
+  "text": "pay",
+  "start": 16.04,
+  "end": 16.2,
+  "p": 0.998
+ },
+ {
+  "text": "me",
+  "start": 16.2,
+  "end": 16.44,
+  "p": 0.996
+ },
+ {
+  "text": "anything",
+  "start": 16.44,
+  "end": 16.88,
+  "p": 0.996
+ },
+ {
+  "text": "unless",
+  "start": 16.88,
+  "end": 17.48,
+  "p": 0.867
+ },
+ {
+  "text": "you",
+  "start": 17.48,
+  "end": 17.7,
+  "p": 0.999
+ },
+ {
+  "text": "get",
+  "start": 17.7,
+  "end": 17.92,
+  "p": 0.999
+ },
+ {
+  "text": "face",
+  "start": 17.92,
+  "end": 18.2,
+  "p": 0.998
+ },
+ {
+  "text": "-to",
+  "start": 18.2,
+  "end": 18.4,
+  "p": 0.955
+ },
+ {
+  "text": "-face",
+  "start": 18.4,
+  "end": 18.6,
+  "p": 0.998
+ },
+ {
+  "text": "meetings",
+  "start": 18.6,
+  "end": 19.04,
+  "p": 0.994
+ },
+ {
+  "text": "with",
+  "start": 19.04,
+  "end": 19.36,
+  "p": 0.999
+ },
+ {
+  "text": "high",
+  "start": 19.36,
+  "end": 19.7,
+  "p": 0.994
+ },
+ {
+  "text": "-intent",
+  "start": 19.7,
+  "end": 19.98,
+  "p": 0.877
+ },
+ {
+  "text": "homeowners",
+  "start": 19.98,
+  "end": 20.56,
+  "p": 0.946
+ },
+ {
+  "text": "who",
+  "start": 20.56,
+  "end": 21.22,
+  "p": 0.957
+ },
+ {
+  "text": "can",
+  "start": 21.22,
+  "end": 21.38,
+  "p": 0.998
+ },
+ {
+  "text": "actually",
+  "start": 21.38,
+  "end": 21.82,
+  "p": 0.998
+ },
+ {
+  "text": "afford",
+  "start": 21.82,
+  "end": 22.28,
+  "p": 0.999
+ },
+ {
+  "text": "the",
+  "start": 22.28,
+  "end": 22.5,
+  "p": 0.996
+ },
+ {
+  "text": "work.",
+  "start": 22.5,
+  "end": 22.78,
+  "p": 0.999
+ },
+ {
+  "text": "No",
+  "start": 23.18,
+  "end": 23.34,
+  "p": 0.989
+ },
+ {
+  "text": "monthly",
+  "start": 23.34,
+  "end": 23.84,
+  "p": 0.996
+ },
+ {
+  "text": "retainers,",
+  "start": 23.84,
+  "end": 24.52,
+  "p": 0.994
+ },
+ {
+  "text": "only",
+  "start": 24.62,
+  "end": 24.98,
+  "p": 0.997
+ },
+ {
+  "text": "pay",
+  "start": 24.98,
+  "end": 25.26,
+  "p": 0.992
+ },
+ {
+  "text": "per",
+  "start": 25.26,
+  "end": 25.48,
+  "p": 0.955
+ },
+ {
+  "text": "estimate.",
+  "start": 25.48,
+  "end": 25.94,
+  "p": 0.996
+ },
+ {
+  "text": "Here's",
+  "start": 26.32,
+  "end": 26.76,
+  "p": 0.993
+ },
+ {
+  "text": "how",
+  "start": 26.76,
+  "end": 26.9,
+  "p": 0.999
+ },
+ {
+  "text": "it",
+  "start": 26.9,
+  "end": 27.1,
+  "p": 0.999
+ },
+ {
+  "text": "works.",
+  "start": 27.1,
+  "end": 27.44,
+  "p": 0.999
+ },
+ {
+  "text": "My",
+  "start": 27.44,
+  "end": 27.98,
+  "p": 0.665
+ },
+ {
+  "text": "team",
+  "start": 27.98,
+  "end": 28.32,
+  "p": 0.989
+ },
+ {
+  "text": "and",
+  "start": 28.32,
+  "end": 28.5,
+  "p": 0.987
+ },
+ {
+  "text": "I",
+  "start": 28.5,
+  "end": 28.84,
+  "p": 0.997
+ },
+ {
+  "text": "generate",
+  "start": 28.84,
+  "end": 29.66,
+  "p": 0.938
+ },
+ {
+  "text": "exclusive",
+  "start": 29.66,
+  "end": 30.36,
+  "p": 0.982
+ },
+ {
+  "text": "homeowner",
+  "start": 30.36,
+  "end": 30.84,
+  "p": 0.912
+ },
+ {
+  "text": "leads",
+  "start": 30.84,
+  "end": 31.24,
+  "p": 0.995
+ },
+ {
+  "text": "for",
+  "start": 31.24,
+  "end": 31.5,
+  "p": 0.996
+ },
+ {
+  "text": "your",
+  "start": 31.5,
+  "end": 31.66,
+  "p": 0.993
+ },
+ {
+  "text": "company.",
+  "start": 31.66,
+  "end": 32.04,
+  "p": 0.998
+ },
+ {
+  "text": "Call",
+  "start": 32.34,
+  "end": 32.44,
+  "p": 0.993
+ },
+ {
+  "text": "them",
+  "start": 32.44,
+  "end": 32.64,
+  "p": 0.994
+ },
+ {
+  "text": "ourselves",
+  "start": 32.64,
+  "end": 33.14,
+  "p": 0.983
+ },
+ {
+  "text": "to",
+  "start": 33.14,
+  "end": 33.44,
+  "p": 0.984
+ },
+ {
+  "text": "make",
+  "start": 33.44,
+  "end": 33.64,
+  "p": 0.998
+ },
+ {
+  "text": "sure",
+  "start": 33.64,
+  "end": 33.9,
+  "p": 0.999
+ },
+ {
+  "text": "they",
+  "start": 33.9,
+  "end": 34.1,
+  "p": 0.987
+ },
+ {
+  "text": "are",
+  "start": 34.1,
+  "end": 34.3,
+  "p": 0.906
+ },
+ {
+  "text": "motivated",
+  "start": 34.3,
+  "end": 34.82,
+  "p": 0.992
+ },
+ {
+  "text": "buyers",
+  "start": 34.82,
+  "end": 35.34,
+  "p": 0.99
+ },
+ {
+  "text": "and",
+  "start": 35.34,
+  "end": 36.0,
+  "p": 0.853
+ },
+ {
+  "text": "financially",
+  "start": 36.0,
+  "end": 36.64,
+  "p": 0.97
+ },
+ {
+  "text": "qualified",
+  "start": 36.64,
+  "end": 37.3,
+  "p": 0.987
+ },
+ {
+  "text": "to",
+  "start": 37.3,
+  "end": 37.78,
+  "p": 0.996
+ },
+ {
+  "text": "move",
+  "start": 37.78,
+  "end": 38.0,
+  "p": 0.999
+ },
+ {
+  "text": "forward",
+  "start": 38.0,
+  "end": 38.34,
+  "p": 0.999
+ },
+ {
+  "text": "with",
+  "start": 38.34,
+  "end": 38.56,
+  "p": 0.998
+ },
+ {
+  "text": "their",
+  "start": 38.56,
+  "end": 38.72,
+  "p": 0.997
+ },
+ {
+  "text": "project,",
+  "start": 38.72,
+  "end": 39.22,
+  "p": 0.92
+ },
+ {
+  "text": "and",
+  "start": 39.48,
+  "end": 39.56,
+  "p": 0.99
+ },
+ {
+  "text": "book",
+  "start": 39.56,
+  "end": 39.72,
+  "p": 0.987
+ },
+ {
+  "text": "them",
+  "start": 39.72,
+  "end": 40.0,
+  "p": 0.998
+ },
+ {
+  "text": "directly",
+  "start": 40.0,
+  "end": 40.52,
+  "p": 0.994
+ },
+ {
+  "text": "into",
+  "start": 40.52,
+  "end": 40.84,
+  "p": 0.995
+ },
+ {
+  "text": "your",
+  "start": 40.84,
+  "end": 41.08,
+  "p": 0.998
+ },
+ {
+  "text": "calendar",
+  "start": 41.08,
+  "end": 41.46,
+  "p": 0.995
+ },
+ {
+  "text": "so",
+  "start": 41.46,
+  "end": 41.76,
+  "p": 0.614
+ },
+ {
+  "text": "you",
+  "start": 41.76,
+  "end": 41.9,
+  "p": 0.995
+ },
+ {
+  "text": "only",
+  "start": 41.9,
+  "end": 42.2,
+  "p": 0.989
+ },
+ {
+  "text": "talk",
+  "start": 42.2,
+  "end": 42.48,
+  "p": 0.994
+ },
+ {
+  "text": "to",
+  "start": 42.48,
+  "end": 42.76,
+  "p": 0.998
+ },
+ {
+  "text": "homeowners",
+  "start": 42.76,
+  "end": 43.16,
+  "p": 0.964
+ },
+ {
+  "text": "who",
+  "start": 43.16,
+  "end": 43.44,
+  "p": 0.994
+ },
+ {
+  "text": "are",
+  "start": 43.44,
+  "end": 43.62,
+  "p": 0.999
+ },
+ {
+  "text": "ready",
+  "start": 43.62,
+  "end": 43.78,
+  "p": 0.998
+ },
+ {
+  "text": "to",
+  "start": 43.78,
+  "end": 44.02,
+  "p": 0.992
+ },
+ {
+  "text": "buy.",
+  "start": 44.02,
+  "end": 44.24,
+  "p": 0.999
+ },
+ {
+  "text": "If",
+  "start": 44.24,
+  "end": 44.8,
+  "p": 0.731
+ },
+ {
+  "text": "you",
+  "start": 44.8,
+  "end": 44.94,
+  "p": 0.998
+ },
+ {
+  "text": "want",
+  "start": 44.94,
+  "end": 45.14,
+  "p": 0.997
+ },
+ {
+  "text": "us",
+  "start": 45.14,
+  "end": 45.3,
+  "p": 0.993
+ },
+ {
+  "text": "to",
+  "start": 45.3,
+  "end": 45.46,
+  "p": 0.997
+ },
+ {
+  "text": "get",
+  "start": 45.46,
+  "end": 45.62,
+  "p": 0.995
+ },
+ {
+  "text": "you",
+  "start": 45.62,
+  "end": 45.84,
+  "p": 0.988
+ },
+ {
+  "text": "high",
+  "start": 45.84,
+  "end": 46.24,
+  "p": 0.869
+ },
+ {
+  "text": "-intent",
+  "start": 46.24,
+  "end": 46.56,
+  "p": 0.741
+ },
+ {
+  "text": "homeowner",
+  "start": 46.56,
+  "end": 47.12,
+  "p": 0.889
+ },
+ {
+  "text": "estimates",
+  "start": 47.12,
+  "end": 47.78,
+  "p": 0.993
+ },
+ {
+  "text": "and",
+  "start": 47.78,
+  "end": 48.36,
+  "p": 0.683
+ },
+ {
+  "text": "only",
+  "start": 48.36,
+  "end": 48.68,
+  "p": 0.993
+ },
+ {
+  "text": "pay",
+  "start": 48.68,
+  "end": 48.96,
+  "p": 0.999
+ },
+ {
+  "text": "us",
+  "start": 48.96,
+  "end": 49.2,
+  "p": 0.997
+ },
+ {
+  "text": "when",
+  "start": 49.2,
+  "end": 49.38,
+  "p": 0.992
+ },
+ {
+  "text": "you're",
+  "start": 49.38,
+  "end": 49.64,
+  "p": 0.914
+ },
+ {
+  "text": "face",
+  "start": 49.64,
+  "end": 49.8,
+  "p": 0.996
+ },
+ {
+  "text": "-to",
+  "start": 49.8,
+  "end": 50.02,
+  "p": 0.865
+ },
+ {
+  "text": "-face",
+  "start": 50.02,
+  "end": 50.26,
+  "p": 0.999
+ },
+ {
+  "text": "with",
+  "start": 50.26,
+  "end": 50.5,
+  "p": 0.998
+ },
+ {
+  "text": "them,",
+  "start": 50.5,
+  "end": 50.72,
+  "p": 0.999
+ },
+ {
+  "text": "click",
+  "start": 50.88,
+  "end": 51.1,
+  "p": 0.97
+ },
+ {
+  "text": "the",
+  "start": 51.1,
+  "end": 51.32,
+  "p": 0.999
+ },
+ {
+  "text": "button",
+  "start": 51.32,
+  "end": 51.58,
+  "p": 0.997
+ },
+ {
+  "text": "below",
+  "start": 51.58,
+  "end": 51.9,
+  "p": 0.998
+ },
+ {
+  "text": "to",
+  "start": 51.9,
+  "end": 52.1,
+  "p": 0.997
+ },
+ {
+  "text": "see",
+  "start": 52.1,
+  "end": 52.38,
+  "p": 0.999
+ },
+ {
+  "text": "if",
+  "start": 52.38,
+  "end": 52.66,
+  "p": 0.997
+ },
+ {
+  "text": "your",
+  "start": 52.66,
+  "end": 52.84,
+  "p": 0.986
+ },
+ {
+  "text": "area",
+  "start": 52.84,
+  "end": 53.14,
+  "p": 0.962
+ },
+ {
+  "text": "is",
+  "start": 53.14,
+  "end": 53.32,
+  "p": 0.77
+ },
+ {
+  "text": "available,",
+  "start": 53.32,
+  "end": 53.8,
+  "p": 0.999
+ },
+ {
+  "text": "as",
+  "start": 53.9,
+  "end": 54.12,
+  "p": 0.997
+ },
+ {
+  "text": "we",
+  "start": 54.12,
+  "end": 54.28,
+  "p": 1.0
+ },
+ {
+  "text": "only",
+  "start": 54.28,
+  "end": 54.52,
+  "p": 0.995
+ },
+ {
+  "text": "work",
+  "start": 54.52,
+  "end": 54.8,
+  "p": 0.999
+ },
+ {
+  "text": "with",
+  "start": 54.8,
+  "end": 55.0,
+  "p": 0.999
+ },
+ {
+  "text": "one",
+  "start": 55.0,
+  "end": 55.26,
+  "p": 0.985
+ },
+ {
+  "text": "contractor",
+  "start": 55.26,
+  "end": 55.82,
+  "p": 0.97
+ },
+ {
+  "text": "per",
+  "start": 55.82,
+  "end": 56.0,
+  "p": 0.991
+ },
+ {
+  "text": "trade",
+  "start": 56.0,
+  "end": 56.46,
+  "p": 0.997
+ },
+ {
+  "text": "in",
+  "start": 56.46,
+  "end": 56.92,
+  "p": 0.97
+ },
+ {
+  "text": "each",
+  "start": 56.92,
+  "end": 57.16,
+  "p": 0.999
+ },
+ {
+  "text": "area.",
+  "start": 57.16,
+  "end": 57.52,
+  "p": 0.999
+ }
+]

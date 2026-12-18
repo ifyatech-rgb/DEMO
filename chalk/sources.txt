@@ -1,0 +1,5 @@
+VoxFlow Media chalkboard ad (style of ref2/ref.mp4).
+Voice: AI voice, Kokoro-82M "am_michael"; script from the client, opening changed to "doing over half a million a year".
+Board plate, chalk grain, chalk and eraser sounds: generated (tools/board.py, tools/grain.py, tools/sfx.py).
+Fonts: Nunito and Caveat (SIL Open Font License, via @fontsource).
+Music: edit/assets/music.mp3 (Mixkit Stock Music Free License), ducked under the voice.

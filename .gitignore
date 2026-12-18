@@ -178,3 +178,9 @@ agencyvo/work/*.wav
 agencyvo/work/*.mp4
 agencyvo/out/
 ref2/*.mp4
+chalk/comp/assets/
+chalk/comp/vendor/
+chalk/comp/.hyperframes/
+chalk/work/*.wav
+chalk/work/*.mp4
+chalk/out/
